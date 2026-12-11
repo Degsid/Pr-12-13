@@ -1,1 +1,38 @@
-
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Домашние рецепты</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <p class="site-name">Домашние рецепты</p>
+</header>
+<nav aria-label="Главное меню">
+    <a href="index.html">Главная</a>
+    <a href="recipes.html">Рецепты</a>
+    <a href="contacts.html">Контакты</a>
+</nav>
+<main>
+    <h1>Контакты</h1>
+    <p>Этот сайт создан двумя участниками в рамках практической работы.</p>
+    <section><h2>Наша команда</h2><p>Участник 1: впишите имя и фамилию.</p><p>Участник 2: впишите имя и фамилию.</p><p>Учебная почта: recipes@example.com (пример, письма не принимаются).</p><p>Адрес и телефон не указаны: это учебный проект без офиса.</p></section>
+    <section>
+        <h2>Обратная связь</h2>
+        <p id="form-note">Это учебный макет формы. Сообщения не отправляются и не сохраняются.</p>
+        <form aria-describedby="form-note">
+            <label for="name">Ваше имя</label>
+            <input id="name" name="name" type="text" placeholder="Введите имя">
+            <label for="email">Электронная почта</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="5" placeholder="Какой рецепт вы хотите предложить?"></textarea>
+            <button type="button" disabled>Отправка недоступна в макете</button>
+        </form>
+    </section>
+</main>
+<footer><p>Нуриев А.А. и Белоногов Д.С.©</p></footer>
+</body>
+</html>
